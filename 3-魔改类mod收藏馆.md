@@ -41,8 +41,12 @@
 [biometweaker](https://minecraft.curseforge.com/projects/biometweaker?gameCategorySlug=mc-mods&projectID=228895)
 
 [Open Terrain Generator (OTG)](https://minecraft.curseforge.com/projects/open-terrain-generator)(功能最全自定义程度最高)
+
+[Nature's Compass](https://minecraft.curseforge.com/projects/natures-compass?gameCategorySlug=mc-mods&projectID=252848)(小工具,方便找群系)
+
 ### 生成结构定制
 [ruins](https://minecraft.curseforge.com/projects/ruins-structure-spawning-system?gameCategorySlug=mc-mods&projectID=227873)
+
 ### 矿物生成
 [ore tweaker](https://minecraft.curseforge.com/projects/ore-tweaker?gameCategorySlug=mc-mods&projectID=242436)
 
@@ -52,9 +56,11 @@
 ### 自定义物品方块机械
 [custom stuff4](https://minecraft.curseforge.com/projects/custom-stuff-4?gameCategorySlug=mc-mods&projectID=266516)
 
+[custom stuff 3](https://minecraft.curseforge.com/projects/custom-stuff-3?gameCategorySlug=mc-mods&projectID=227634)
+
 [custom stuff 2](http://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1275500-cubex2s-mods-all-mods-available-for-1-8-9)
 
-(只推荐custom stuff 其他零散mod功能单一且不方便.由于三个版本均采用同一种格式or Api.因此cs2可以跟cs3混搭使用,cs3和cs4可以混搭使用.cs2功能最全甚至可以进行多方块结构定制.cs3为图像界面化设置,适用于简单生成，物品定制.cs4可以添加多输入多输出设备)
+(只推荐custom stuff 其他零散mod功能单一且不方便.由于三个版本均采用同一种前置Api.因此cs2可以跟cs3混搭使用,cs3和cs4可以混搭使用.cs2功能最全甚至可以进行多方块结构定制.cs3为图像界面化设置,适用于简单生成，物品定制.cs4可以添加多输入多输出设备)
 ### 矿物统一化
 [unidict](https://minecraft.curseforge.com/projects/unidict)
 
@@ -62,3 +68,6 @@
 
 ### 地图定制锁定
 [lock down](https://minecraft.curseforge.com/projects/lockdown?gameCategorySlug=mc-mods&projectID=244019)
+
+### 指令相关
+[FTB Utilties](https://minecraft.curseforge.com/projects/ftb-utilities?gameCategorySlug=mc-mods&projectID=237102)(mod服务器专用,多功能于一体,从指令,区块地图设置到指南定制一应俱全)
